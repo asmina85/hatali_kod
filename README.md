@@ -6,9 +6,9 @@ while = 2026
 Kullanıcı Adı = "Ebru"
 sistem_durumu$ = True
 
-![kod](hata.png)
 
-#doğru kod
+
+# doğru kod
 
 asistan_ismi = "KODİ"
 
@@ -25,3 +25,6 @@ print(asistan_bellek_kapasitesi)
 print(yil)
 print(kullanici_adi)
 print(sistem_durumu)
+
+![kod](hata.png)
+![kural](kural.png)
